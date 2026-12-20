@@ -16,4 +16,4 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       - name: Run autofmt
-        uses: area44/autofmt-action@d2c585d7e412b237cde77b054c680835fc5d3999 # v0.1.0
+        uses: area44/autofmt-action@90ca89054d296c4a8847fd3b51206652eb21df53 # v0.2.0
